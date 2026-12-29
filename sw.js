@@ -1,6 +1,6 @@
-const C='pawpaw-v1';
+const C='pawpaw-v2';
 const V='https://www.gstatic.com/firebasejs/10.12.2/';
-const FILES=['./','index.html','manifest.json','icon.png',V+'firebase-app-compat.js',V+'firebase-auth-compat.js',V+'firebase-firestore-compat.js'];
+const FILES=['./','index.html','manifest.json','icon.png?v=2',V+'firebase-app-compat.js',V+'firebase-auth-compat.js',V+'firebase-firestore-compat.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
 self.addEventListener('fetch',e=>{
